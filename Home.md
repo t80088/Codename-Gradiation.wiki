@@ -1,1 +1,1 @@
-Welcome to the Codename-Gradiation wiki!
+Welcome to the Codename-Graduation wiki!
